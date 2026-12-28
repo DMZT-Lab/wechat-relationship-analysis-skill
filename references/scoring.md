@@ -1,18 +1,34 @@
-# Eight-dimension score
+# 评分标准
 
-The total is the sum of eight integer scores and is separate from confidence.
+八项各给一个整数，加起来就是总分，满分 100。
 
-| Dimension | Maximum |
-| --- | ---: |
-| Interaction intensity | 20 |
-| Recent activity | 15 |
-| Stability | 15 |
-| Reciprocity and initiative | 10 |
-| Emotional warmth | 15 |
-| Relationship depth | 10 |
-| Offline and life overlap | 10 |
-| Special relationship adjustment | 5 |
+| 项目 | 满分 | 怎么给 |
+| --- | ---: | --- |
+| 互动强度 `intensity` | 20 | 0–6 偶尔几句；7–13 每周都有来往；14–20 多数日子在聊，或常有长对话 |
+| 近期活跃 `recent` | 15 | 看最近 28 天。0–5 几乎没说话；6–10 有几次来往；11–15 来往频繁，或明显比前 28 天多 |
+| 持续稳定 `stability` | 15 | 0–5 只集中在某几天；6–10 断断续续；11–15 多数月份都有联系 |
+| 双向与主动 `reciprocity` | 10 | 0–3 基本是一方在说；4–6 有来有回，多由一方开头；7–10 两边都会主动 |
+| 情感温度 `warmth` | 15 | 0–5 只谈事情；6–10 有问候、玩笑、感谢；11–15 多次关心对方的具体事 |
+| 关系深度 `depth` | 10 | 0–3 公事或寒暄；4–6 会聊近况和看法；7–10 谈过压力、家事或重大决定，或托付过要紧的事 |
+| 生活交集 `overlap` | 10 | 0–3 没有共同活动的记录；4–6 有约定，或确认见过一两次；7–10 多次确认见面或一起做事 |
+| 特殊关系修正 `special` | 5 | 一般给 0。家人、伴侣、多年好友平时靠见面或电话联系、微信里聊得少时才加，并写明依据 |
 
-Use the full available context. Message count alone cannot establish closeness. Work assignments can support interaction evidence, but they do not by themselves support warmth, depth or offline closeness. Missing evidence receives a low score and an explicit low-confidence explanation. Never infer a person's motives or feelings as facts.
+分数段只给大致范围，具体几分由读记录的人（或 AI）定。
 
-Each reviewed contact should retain a short reason, analysis interval, confidence and evidence references. Group evidence must identify the contact in the current address book and show a direct reply, quote or targeted mention. Ordinary group activity is context only.
+28 天从导出范围的结束日往回数，不从最后一条消息数。这样，很久没联系的人不会显得活跃，不同的人也能放在一起比。
+
+## 容易给错的地方
+
+- **消息多不等于亲近。** 同事一天派十次活，互动强度可以高，情感温度、关系深度和生活交集不会跟着涨。
+- **约了不等于见了。** 「周末一起吃饭吗」「好」只能算约定。要有「到家了」「今天打爽了」这类事后的话，才算见过。
+- **群里热闹不算数。** 对方在群里直接回复你、引用你或点名找你，才计入。只给通讯录或用户确认的好友计分。仅凭昵称或历史私聊不能确认当前好友身份。
+- **没有材料就给低分。** 在 `gaps` 里写清缺什么，不要按印象补。
+- **只写看得见的事。** 可以写「两周后来问面试结果」，不要写「对方很在乎你」。
+
+## 置信度
+
+置信度说的是材料够不够，跟分数高低无关。
+
+- **高**：时段完整，两边的话都在，主要判断都有原话。
+- **中**：大体完整，但有电话、语音或线下的部分看不到。
+- **低**：消息很少，或缺了整段时间。

@@ -1,0 +1,914 @@
+{
+ "metadata": {
+  "chat": "纸飞机",
+  "chat_username": "demo-plane",
+  "chat_type": "private",
+  "timezone": "Asia/Shanghai",
+  "range_start_inclusive": "2026-09-01T00:00:00+08:00",
+  "range_end_exclusive": "2026-12-21T00:00:00+08:00",
+  "message_count": 90,
+  "scope_note": "虚构示例，与任何真实人物无关。"
+ },
+ "messages": [
+  {
+   "timestamp": 1788310800,
+   "time": "2026-09-02T09:00:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 1,
+   "server_id": "demo-plane-0001",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1788311160,
+   "time": "2026-09-02T09:06:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 2,
+   "server_id": "demo-plane-0002",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1788415620,
+   "time": "2026-09-03T14:07:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 3,
+   "server_id": "demo-plane-0003",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1788415980,
+   "time": "2026-09-03T14:13:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 4,
+   "server_id": "demo-plane-0004",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1788750840,
+   "time": "2026-09-07T11:14:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 5,
+   "server_id": "demo-plane-0005",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1788751200,
+   "time": "2026-09-07T11:20:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 6,
+   "server_id": "demo-plane-0006",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1788942060,
+   "time": "2026-09-09T16:21:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 7,
+   "server_id": "demo-plane-0007",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1788942420,
+   "time": "2026-09-09T16:27:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 8,
+   "server_id": "demo-plane-0008",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1789018080,
+   "time": "2026-09-10T13:28:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 9,
+   "server_id": "demo-plane-0009",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1789018440,
+   "time": "2026-09-10T13:34:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 10,
+   "server_id": "demo-plane-0010",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1789353300,
+   "time": "2026-09-14T10:35:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 11,
+   "server_id": "demo-plane-0011",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1789353660,
+   "time": "2026-09-14T10:41:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 12,
+   "server_id": "demo-plane-0012",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1789544520,
+   "time": "2026-09-16T15:42:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 13,
+   "server_id": "demo-plane-0013",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1789544880,
+   "time": "2026-09-16T15:48:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 14,
+   "server_id": "demo-plane-0014",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1789620540,
+   "time": "2026-09-17T12:49:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 15,
+   "server_id": "demo-plane-0015",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1789620900,
+   "time": "2026-09-17T12:55:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 16,
+   "server_id": "demo-plane-0016",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1789952760,
+   "time": "2026-09-21T09:06:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 17,
+   "server_id": "demo-plane-0017",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1789953120,
+   "time": "2026-09-21T09:12:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 18,
+   "server_id": "demo-plane-0018",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1790143980,
+   "time": "2026-09-23T14:13:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 19,
+   "server_id": "demo-plane-0019",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1790144340,
+   "time": "2026-09-23T14:19:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 20,
+   "server_id": "demo-plane-0020",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1790220000,
+   "time": "2026-09-24T11:20:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 21,
+   "server_id": "demo-plane-0021",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1790220360,
+   "time": "2026-09-24T11:26:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 22,
+   "server_id": "demo-plane-0022",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1790584020,
+   "time": "2026-09-28T16:27:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 23,
+   "server_id": "demo-plane-0023",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1790584380,
+   "time": "2026-09-28T16:33:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 24,
+   "server_id": "demo-plane-0024",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1790746440,
+   "time": "2026-09-30T13:34:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 25,
+   "server_id": "demo-plane-0025",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1790746800,
+   "time": "2026-09-30T13:40:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 26,
+   "server_id": "demo-plane-0026",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1791427260,
+   "time": "2026-10-08T10:41:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 27,
+   "server_id": "demo-plane-0027",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1791427620,
+   "time": "2026-10-08T10:47:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 28,
+   "server_id": "demo-plane-0028",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1791791280,
+   "time": "2026-10-12T15:48:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 29,
+   "server_id": "demo-plane-0029",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1791791640,
+   "time": "2026-10-12T15:54:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 30,
+   "server_id": "demo-plane-0030",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1791950700,
+   "time": "2026-10-14T12:05:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 31,
+   "server_id": "demo-plane-0031",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1791951060,
+   "time": "2026-10-14T12:11:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 32,
+   "server_id": "demo-plane-0032",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1792026720,
+   "time": "2026-10-15T09:12:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 33,
+   "server_id": "demo-plane-0033",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1792027080,
+   "time": "2026-10-15T09:18:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 34,
+   "server_id": "demo-plane-0034",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1792390740,
+   "time": "2026-10-19T14:19:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 35,
+   "server_id": "demo-plane-0035",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1792391100,
+   "time": "2026-10-19T14:25:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 36,
+   "server_id": "demo-plane-0036",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1792553160,
+   "time": "2026-10-21T11:26:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 37,
+   "server_id": "demo-plane-0037",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1792553520,
+   "time": "2026-10-21T11:32:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 38,
+   "server_id": "demo-plane-0038",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1792657980,
+   "time": "2026-10-22T16:33:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 39,
+   "server_id": "demo-plane-0039",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1792658340,
+   "time": "2026-10-22T16:39:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 40,
+   "server_id": "demo-plane-0040",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1792993200,
+   "time": "2026-10-26T13:40:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 41,
+   "server_id": "demo-plane-0041",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1792993560,
+   "time": "2026-10-26T13:46:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 42,
+   "server_id": "demo-plane-0042",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1793155620,
+   "time": "2026-10-28T10:47:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 43,
+   "server_id": "demo-plane-0043",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1793155980,
+   "time": "2026-10-28T10:53:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 44,
+   "server_id": "demo-plane-0044",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1793257440,
+   "time": "2026-10-29T15:04:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 45,
+   "server_id": "demo-plane-0045",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1793257800,
+   "time": "2026-10-29T15:10:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 46,
+   "server_id": "demo-plane-0046",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1793592660,
+   "time": "2026-11-02T12:11:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 47,
+   "server_id": "demo-plane-0047",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1793593020,
+   "time": "2026-11-02T12:17:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 48,
+   "server_id": "demo-plane-0048",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1793755080,
+   "time": "2026-11-04T09:18:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 49,
+   "server_id": "demo-plane-0049",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1793755440,
+   "time": "2026-11-04T09:24:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 50,
+   "server_id": "demo-plane-0050",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1793859900,
+   "time": "2026-11-05T14:25:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 51,
+   "server_id": "demo-plane-0051",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1793860260,
+   "time": "2026-11-05T14:31:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 52,
+   "server_id": "demo-plane-0052",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1794195120,
+   "time": "2026-11-09T11:32:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 53,
+   "server_id": "demo-plane-0053",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1794195480,
+   "time": "2026-11-09T11:38:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 54,
+   "server_id": "demo-plane-0054",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1794386340,
+   "time": "2026-11-11T16:39:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 55,
+   "server_id": "demo-plane-0055",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1794386700,
+   "time": "2026-11-11T16:45:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 56,
+   "server_id": "demo-plane-0056",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1794462360,
+   "time": "2026-11-12T13:46:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 57,
+   "server_id": "demo-plane-0057",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1794462720,
+   "time": "2026-11-12T13:52:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 58,
+   "server_id": "demo-plane-0058",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1794794580,
+   "time": "2026-11-16T10:03:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 59,
+   "server_id": "demo-plane-0059",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1794794940,
+   "time": "2026-11-16T10:09:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 60,
+   "server_id": "demo-plane-0060",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1794985800,
+   "time": "2026-11-18T15:10:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 61,
+   "server_id": "demo-plane-0061",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1794986160,
+   "time": "2026-11-18T15:16:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 62,
+   "server_id": "demo-plane-0062",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1795061820,
+   "time": "2026-11-19T12:17:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 63,
+   "server_id": "demo-plane-0063",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1795062180,
+   "time": "2026-11-19T12:23:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 64,
+   "server_id": "demo-plane-0064",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1795167900,
+   "time": "2026-11-20T17:45:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 65,
+   "server_id": "demo-plane-0065",
+   "content": "你桌上那盆绿萝快渴死了，我浇了点水"
+  },
+  {
+   "timestamp": 1795168020,
+   "time": "2026-11-20T17:47:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 66,
+   "server_id": "demo-plane-0066",
+   "content": "救命之恩"
+  },
+  {
+   "timestamp": 1795397040,
+   "time": "2026-11-23T09:24:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 67,
+   "server_id": "demo-plane-0067",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1795397400,
+   "time": "2026-11-23T09:30:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 68,
+   "server_id": "demo-plane-0068",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1795588260,
+   "time": "2026-11-25T14:31:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 69,
+   "server_id": "demo-plane-0069",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1795588620,
+   "time": "2026-11-25T14:37:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 70,
+   "server_id": "demo-plane-0070",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1795664280,
+   "time": "2026-11-26T11:38:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 71,
+   "server_id": "demo-plane-0071",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1795664640,
+   "time": "2026-11-26T11:44:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 72,
+   "server_id": "demo-plane-0072",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1796028300,
+   "time": "2026-11-30T16:45:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 73,
+   "server_id": "demo-plane-0073",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1796028660,
+   "time": "2026-11-30T16:51:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 74,
+   "server_id": "demo-plane-0074",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1796187720,
+   "time": "2026-12-02T13:02:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 75,
+   "server_id": "demo-plane-0075",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1796188080,
+   "time": "2026-12-02T13:08:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 76,
+   "server_id": "demo-plane-0076",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1796263740,
+   "time": "2026-12-03T10:09:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 77,
+   "server_id": "demo-plane-0077",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1796264100,
+   "time": "2026-12-03T10:15:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 78,
+   "server_id": "demo-plane-0078",
+   "content": "补上了，刷新看看"
+  },
+  {
+   "timestamp": 1796627760,
+   "time": "2026-12-07T15:16:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 79,
+   "server_id": "demo-plane-0079",
+   "content": "客户那边想提前两天"
+  },
+  {
+   "timestamp": 1796628120,
+   "time": "2026-12-07T15:22:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 80,
+   "server_id": "demo-plane-0080",
+   "content": "来不及，最多提前一天"
+  },
+  {
+   "timestamp": 1796790180,
+   "time": "2026-12-09T12:23:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 81,
+   "server_id": "demo-plane-0081",
+   "content": "测试环境又挂了"
+  },
+  {
+   "timestamp": 1796790540,
+   "time": "2026-12-09T12:29:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 82,
+   "server_id": "demo-plane-0082",
+   "content": "我重启一下"
+  },
+  {
+   "timestamp": 1796866200,
+   "time": "2026-12-10T09:30:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 83,
+   "server_id": "demo-plane-0083",
+   "content": "周报记得今天交"
+  },
+  {
+   "timestamp": 1796866560,
+   "time": "2026-12-10T09:36:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 84,
+   "server_id": "demo-plane-0084",
+   "content": "好，五点前"
+  },
+  {
+   "timestamp": 1797230220,
+   "time": "2026-12-14T14:37:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 85,
+   "server_id": "demo-plane-0085",
+   "content": "会议改到三点"
+  },
+  {
+   "timestamp": 1797230580,
+   "time": "2026-12-14T14:43:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 86,
+   "server_id": "demo-plane-0086",
+   "content": "知道了"
+  },
+  {
+   "timestamp": 1797392640,
+   "time": "2026-12-16T11:44:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 87,
+   "server_id": "demo-plane-0087",
+   "content": "排期表更新了，你看一下第三行"
+  },
+  {
+   "timestamp": 1797393000,
+   "time": "2026-12-16T11:50:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 88,
+   "server_id": "demo-plane-0088",
+   "content": "收到，我下午改"
+  },
+  {
+   "timestamp": 1797494460,
+   "time": "2026-12-17T16:01:00+08:00",
+   "sender": "纸飞机",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 89,
+   "server_id": "demo-plane-0089",
+   "content": "接口文档缺一个返回字段"
+  },
+  {
+   "timestamp": 1797494820,
+   "time": "2026-12-17T16:07:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 90,
+   "server_id": "demo-plane-0090",
+   "content": "补上了，刷新看看"
+  }
+ ]
+}

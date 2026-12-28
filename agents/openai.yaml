@@ -1,3 +1,4 @@
 interface:
-  display_name: "微信聊天记录导出"
-  short_description: "在 Windows 本机直接导出指定群聊和好友的聊天记录，支持时间筛选和全部历史"
+  display_name: "微信聊天记录与亲密度分析"
+  short_description: "分析已导出的微信记录，核对八项评分与消息依据，生成离线看板"
+  default_prompt: "请用 $wechat-relationship-analysis 分析我指定的聊天记录，核对评分依据并生成一份离线看板。"

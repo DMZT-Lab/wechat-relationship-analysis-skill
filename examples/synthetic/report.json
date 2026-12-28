@@ -1,0 +1,218 @@
+{
+ "format": "wechat-relationship-report",
+ "version": 1,
+ "generated_at": "2026-12-21",
+ "contacts": [
+  {
+   "id": "demo-orange",
+   "name": "橘子岛",
+   "period": {
+    "start": "2026-09-01",
+    "end": "2026-12-20"
+   },
+   "scores": {
+    "intensity": 6,
+    "recent": 12,
+    "stability": 13,
+    "reciprocity": 9,
+    "warmth": 13,
+    "depth": 8,
+    "overlap": 6,
+    "special": 0
+   },
+   "total": 67,
+   "confidence": "中",
+   "comment": "12 月一起打了两次球，一人约了一回。面试过去两周，对方还来问结果。",
+   "reasons": {
+    "intensity": "隔一两周聊一次，一次十句以内",
+    "recent": "最近 28 天聊了 8 天，前 28 天只有一次约球",
+    "stability": "四个月里每个月都有联系",
+    "reciprocity": "约球、问近况，两边都开过头",
+    "warmth": "面试前鼓励过两次，考完两周又来问结果",
+    "depth": "聊过换工作，对方帮忙改简历",
+    "overlap": "两次打完球都在微信里聊过",
+    "special": "不适用"
+   },
+   "evidence": [
+    {
+     "time": "2026-10-18T09:10:00+08:00",
+     "note": "听你说想换工作，第二天主动要简历来看",
+     "message_id": "demo-orange-0020"
+    },
+    {
+     "time": "2026-12-05T18:22:00+08:00",
+     "note": "打完球当天的消息，能确认见过面",
+     "message_id": "demo-orange-0034"
+    },
+    {
+     "time": "2026-12-15T19:45:00+08:00",
+     "note": "隔了两周还记得问面试结果",
+     "message_id": "demo-orange-0040"
+    }
+   ],
+   "gaps": [
+    "10 月 17 日有一通 42 分钟的电话，内容没有记录"
+   ],
+   "previous_total": 63
+  },
+  {
+   "id": "demo-green",
+   "name": "青山",
+   "period": {
+    "start": "2026-09-01",
+    "end": "2026-12-20"
+   },
+   "scores": {
+    "intensity": 10,
+    "recent": 9,
+    "stability": 12,
+    "reciprocity": 8,
+    "warmth": 10,
+    "depth": 7,
+    "overlap": 4,
+    "special": 0
+   },
+   "total": 60,
+   "confidence": "中",
+   "comment": "大学室友，每周会聊一两次。家里的事会跟你说。",
+   "reasons": {
+    "intensity": "每周一两次",
+    "recent": "最近 28 天聊了 5 天",
+    "stability": "每个月都有",
+    "reciprocity": "开头的次数差不多",
+    "warmth": "会互相提醒体检、降温",
+    "depth": "谈过父母住院的事",
+    "overlap": "约过一次饭，吃完发了照片",
+    "special": "不适用"
+   },
+   "gaps": [
+    "电话里聊的内容没有记录"
+   ],
+   "previous_total": 58
+  },
+  {
+   "id": "demo-plane",
+   "name": "纸飞机",
+   "period": {
+    "start": "2026-09-01",
+    "end": "2026-12-20"
+   },
+   "scores": {
+    "intensity": 13,
+    "recent": 11,
+    "stability": 14,
+    "reciprocity": 5,
+    "warmth": 5,
+    "depth": 2,
+    "overlap": 2,
+    "special": 0
+   },
+   "total": 52,
+   "confidence": "高",
+   "comment": "几乎都是工作。消息很多，私下只聊过一次绿萝。",
+   "reasons": {
+    "intensity": "每周三次左右，都是对进度",
+    "recent": "最近 28 天聊了 12 天，和前 28 天差不多",
+    "stability": "除了国庆假期每周都有",
+    "reciprocity": "多数时候是对方先开口",
+    "warmth": "只有一次工作以外的关心",
+    "depth": "没有谈过私事",
+    "overlap": "同一间办公室，没有私下见面的记录",
+    "special": "不适用"
+   },
+   "evidence": [
+    {
+     "time": "2026-11-20T17:45:00+08:00",
+     "note": "唯一一次聊到工作以外的事",
+     "message_id": "demo-plane-0065"
+    },
+    {
+     "time": "2026-12-10T09:30:00+08:00",
+     "note": "提醒提交周报，属于工作安排",
+     "message_id": "demo-plane-0083"
+    }
+   ],
+   "previous_total": 52
+  },
+  {
+   "id": "demo-whale",
+   "name": "小鲸",
+   "period": {
+    "start": "2026-09-01",
+    "end": "2026-12-20"
+   },
+   "scores": {
+    "intensity": 8,
+    "recent": 6,
+    "stability": 7,
+    "reciprocity": 6,
+    "warmth": 8,
+    "depth": 5,
+    "overlap": 3,
+    "special": 0
+   },
+   "total": 43,
+   "confidence": "中",
+   "comment": "聊过一起打球，还没约成。话不多，语气很熟。",
+   "gaps": [
+    "只有私聊，群里的互动还没读"
+   ],
+   "previous_total": 40
+  },
+  {
+   "id": "demo-flower",
+   "name": "花田",
+   "period": {
+    "start": "2026-09-01",
+    "end": "2026-12-20"
+   },
+   "scores": {
+    "intensity": 5,
+    "recent": 3,
+    "stability": 4,
+    "reciprocity": 4,
+    "warmth": 6,
+    "depth": 3,
+    "overlap": 3,
+    "special": 0
+   },
+   "total": 28,
+   "confidence": "低",
+   "comment": "逢年过节会聊几句，对方记得你的生日。",
+   "gaps": [
+    "9 月以前的记录没有导出"
+   ],
+   "previous_total": 31
+  },
+  {
+   "id": "demo-moon",
+   "name": "半月",
+   "period": {
+    "start": "2026-09-01",
+    "end": "2026-12-20"
+   },
+   "scores": {
+    "intensity": 3,
+    "recent": 1,
+    "stability": 2,
+    "reciprocity": 3,
+    "warmth": 4,
+    "depth": 2,
+    "overlap": 1,
+    "special": 0
+   },
+   "total": 16,
+   "confidence": "低",
+   "comment": "9 月聊过一次旅行，之后没有消息。",
+   "gaps": [
+    "记录太少，只能说明最近联系少"
+   ]
+  }
+ ],
+ "pending": [
+  {
+   "name": "阿檐",
+   "reason": "导出文件打不开，需要重新导出"
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "metadata": {
+  "chat": "橘子岛",
+  "chat_username": "demo-orange",
+  "chat_type": "private",
+  "timezone": "Asia/Shanghai",
+  "range_start_inclusive": "2026-09-01T00:00:00+08:00",
+  "range_end_exclusive": "2026-12-21T00:00:00+08:00",
+  "message_count": 45,
+  "scope_note": "虚构示例，与任何真实人物无关。"
+ },
+ "messages": [
+  {
+   "timestamp": 1788610260,
+   "time": "2026-09-05T20:11:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 1,
+   "server_id": "demo-orange-0001",
+   "content": "在吗，你上次说的那家面馆叫什么来着"
+  },
+  {
+   "timestamp": 1788610440,
+   "time": "2026-09-05T20:14:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 2,
+   "server_id": "demo-orange-0002",
+   "content": "老陈家，地铁口出来左转"
+  },
+  {
+   "timestamp": 1788610440,
+   "time": "2026-09-05T20:14:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 3,
+   "server_id": "demo-orange-0003",
+   "content": "对对对，明天去吃"
+  },
+  {
+   "timestamp": 1788670920,
+   "time": "2026-09-06T13:02:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "图片",
+   "local_id": 4,
+   "server_id": "demo-orange-0004",
+   "content": "[图片]"
+  },
+  {
+   "timestamp": 1788670980,
+   "time": "2026-09-06T13:03:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 5,
+   "server_id": "demo-orange-0005",
+   "content": "加了两份辣子，后悔了"
+  },
+  {
+   "timestamp": 1788672000,
+   "time": "2026-09-06T13:20:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 6,
+   "server_id": "demo-orange-0006",
+   "content": "哈哈哈活该"
+  },
+  {
+   "timestamp": 1789825200,
+   "time": "2026-09-19T21:40:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 7,
+   "server_id": "demo-orange-0007",
+   "content": "你那台旧显示器还出吗"
+  },
+  {
+   "timestamp": 1789825920,
+   "time": "2026-09-19T21:52:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 8,
+   "server_id": "demo-orange-0008",
+   "content": "出，你要就直接来拿，不收钱"
+  },
+  {
+   "timestamp": 1789825980,
+   "time": "2026-09-19T21:53:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 9,
+   "server_id": "demo-orange-0009",
+   "content": "那请你喝奶茶"
+  },
+  {
+   "timestamp": 1789825980,
+   "time": "2026-09-19T21:53:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 10,
+   "server_id": "demo-orange-0010",
+   "content": "成交"
+  },
+  {
+   "timestamp": 1789986600,
+   "time": "2026-09-21T18:30:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 11,
+   "server_id": "demo-orange-0011",
+   "content": "显示器搬到家了，能亮"
+  },
+  {
+   "timestamp": 1789987260,
+   "time": "2026-09-21T18:41:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 12,
+   "server_id": "demo-orange-0012",
+   "content": "底座有点晃，垫张纸就好"
+  },
+  {
+   "timestamp": 1790996700,
+   "time": "2026-10-03T11:05:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 13,
+   "server_id": "demo-orange-0013",
+   "content": "节日快乐，回老家了没"
+  },
+  {
+   "timestamp": 1790998200,
+   "time": "2026-10-03T11:30:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 14,
+   "server_id": "demo-orange-0014",
+   "content": "回了，天天被问工作"
+  },
+  {
+   "timestamp": 1790998260,
+   "time": "2026-10-03T11:31:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 15,
+   "server_id": "demo-orange-0015",
+   "content": "我也是，已经躲到楼顶了"
+  },
+  {
+   "timestamp": 1792246500,
+   "time": "2026-10-17T22:15:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 16,
+   "server_id": "demo-orange-0016",
+   "content": "最近有点烦，可能要换工作"
+  },
+  {
+   "timestamp": 1792246680,
+   "time": "2026-10-17T22:18:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 17,
+   "server_id": "demo-orange-0017",
+   "content": "怎么了，方便打电话吗"
+  },
+  {
+   "timestamp": 1792246740,
+   "time": "2026-10-17T22:19:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 18,
+   "server_id": "demo-orange-0018",
+   "content": "行"
+  },
+  {
+   "timestamp": 1792246800,
+   "time": "2026-10-17T22:20:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "通话",
+   "local_id": 19,
+   "server_id": "demo-orange-0019",
+   "content": "[语音通话] 42 分钟"
+  },
+  {
+   "timestamp": 1792285800,
+   "time": "2026-10-18T09:10:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 20,
+   "server_id": "demo-orange-0020",
+   "content": "睡醒好点没，简历发我我帮你看看"
+  },
+  {
+   "timestamp": 1792298400,
+   "time": "2026-10-18T12:40:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 21,
+   "server_id": "demo-orange-0021",
+   "content": "好多了，晚上发你"
+  },
+  {
+   "timestamp": 1792328520,
+   "time": "2026-10-18T21:02:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文件",
+   "local_id": 22,
+   "server_id": "demo-orange-0022",
+   "content": "[文件]"
+  },
+  {
+   "timestamp": 1792336500,
+   "time": "2026-10-18T23:15:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 23,
+   "server_id": "demo-orange-0023",
+   "content": "第二段项目经历写得太虚，加两个数字"
+  },
+  {
+   "timestamp": 1792336560,
+   "time": "2026-10-18T23:16:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 24,
+   "server_id": "demo-orange-0024",
+   "content": "有道理，我改"
+  },
+  {
+   "timestamp": 1794050400,
+   "time": "2026-11-07T19:20:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 25,
+   "server_id": "demo-orange-0025",
+   "content": "周末有空吗，体育馆能订到场"
+  },
+  {
+   "timestamp": 1794050760,
+   "time": "2026-11-07T19:26:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 26,
+   "server_id": "demo-orange-0026",
+   "content": "周日下午可以"
+  },
+  {
+   "timestamp": 1794050820,
+   "time": "2026-11-07T19:27:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 27,
+   "server_id": "demo-orange-0027",
+   "content": "那我订三点"
+  },
+  {
+   "timestamp": 1795609800,
+   "time": "2026-11-25T20:30:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 28,
+   "server_id": "demo-orange-0028",
+   "content": "下周二面试，有点慌"
+  },
+  {
+   "timestamp": 1795610040,
+   "time": "2026-11-25T20:34:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 29,
+   "server_id": "demo-orange-0029",
+   "content": "你准备得够久了，早点睡"
+  },
+  {
+   "timestamp": 1796083500,
+   "time": "2026-12-01T08:05:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 30,
+   "server_id": "demo-orange-0030",
+   "content": "今天面试加油"
+  },
+  {
+   "timestamp": 1796100600,
+   "time": "2026-12-01T12:50:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 31,
+   "server_id": "demo-orange-0031",
+   "content": "结束了，感觉还行"
+  },
+  {
+   "timestamp": 1796299800,
+   "time": "2026-12-03T20:10:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 32,
+   "server_id": "demo-orange-0032",
+   "content": "周六打球不，我来订场"
+  },
+  {
+   "timestamp": 1796300100,
+   "time": "2026-12-03T20:15:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 33,
+   "server_id": "demo-orange-0033",
+   "content": "打！"
+  },
+  {
+   "timestamp": 1796466120,
+   "time": "2026-12-05T18:22:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 34,
+   "server_id": "demo-orange-0034",
+   "content": "今天打爽了，胳膊抬不起来"
+  },
+  {
+   "timestamp": 1796466600,
+   "time": "2026-12-05T18:30:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 35,
+   "server_id": "demo-orange-0035",
+   "content": "你最后那个球压线了，我服"
+  },
+  {
+   "timestamp": 1796994000,
+   "time": "2026-12-11T21:00:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 36,
+   "server_id": "demo-orange-0036",
+   "content": "这周六轮到我约你，老地方三点？"
+  },
+  {
+   "timestamp": 1796994480,
+   "time": "2026-12-11T21:08:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 37,
+   "server_id": "demo-orange-0037",
+   "content": "可以，我带水"
+  },
+  {
+   "timestamp": 1797073380,
+   "time": "2026-12-12T19:03:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 38,
+   "server_id": "demo-orange-0038",
+   "content": "到家了，下次叫上小鲸"
+  },
+  {
+   "timestamp": 1797073800,
+   "time": "2026-12-12T19:10:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 39,
+   "server_id": "demo-orange-0039",
+   "content": "好，她上次还说想来"
+  },
+  {
+   "timestamp": 1797335100,
+   "time": "2026-12-15T19:45:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 40,
+   "server_id": "demo-orange-0040",
+   "content": "上次面试怎么样了？"
+  },
+  {
+   "timestamp": 1797335880,
+   "time": "2026-12-15T19:58:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 41,
+   "server_id": "demo-orange-0041",
+   "content": "过了，月底入职"
+  },
+  {
+   "timestamp": 1797335880,
+   "time": "2026-12-15T19:58:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 42,
+   "server_id": "demo-orange-0042",
+   "content": "太好了！请客请客"
+  },
+  {
+   "timestamp": 1797335940,
+   "time": "2026-12-15T19:59:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 43,
+   "server_id": "demo-orange-0043",
+   "content": "必须的，地方你挑"
+  },
+  {
+   "timestamp": 1797690600,
+   "time": "2026-12-19T22:30:00+08:00",
+   "sender": "我",
+   "sender_role": "self",
+   "type": "文本",
+   "local_id": 44,
+   "server_id": "demo-orange-0044",
+   "content": "发你三家店，你选"
+  },
+  {
+   "timestamp": 1797691260,
+   "time": "2026-12-19T22:41:00+08:00",
+   "sender": "橘子岛",
+   "sender_role": "contact",
+   "type": "文本",
+   "local_id": 45,
+   "server_id": "demo-orange-0045",
+   "content": "第二家，听说要排队"
+  }
+ ]
+}
