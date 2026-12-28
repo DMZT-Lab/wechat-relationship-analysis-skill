@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AES-CBC 后端 helper —— pycryptodome(Windows/VM ARM64) 优先, cryptography(macOS) 回退.
 
-VENDORED: 两个解密项目(wechat-decrypt / wecom-agent)各一份相同代码, 改一处同步另一处.
+VENDORED: AES helper adapted from the licensed wechat-decrypt source listed in THIRD_PARTY.md.
 解密核心 import 它, 避免 mac/win 因 AES 库不同而分叉.
 """
 
