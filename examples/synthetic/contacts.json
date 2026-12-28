@@ -1,0 +1,12 @@
+{
+  "contacts": [
+    {
+      "id": "contact-demo-001",
+      "name": "示例联系人甲",
+      "messages": [
+        {"id": "msg-demo-001", "speaker": "self", "time": "2026-01-03T09:00:00+08:00", "text": "周末一起吃饭吗？"},
+        {"id": "msg-demo-002", "speaker": "contact", "time": "2026-01-03T09:05:00+08:00", "text": "好，我来安排。"}
+      ]
+    }
+  ]
+}
